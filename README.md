@@ -2,4 +2,4 @@
 
 - 🏫 Software engineering student at Aarhus University.
 - 🐬 Currently volunteering in the Low Voltage department at AU Dolphins, developing their Formula Student car "Winter"
-- 💼 Working student at [Millarco](https://www.millarco.dk/), developing an MCP server 
+- 💼 Student developer at [Millarco](https://www.millarco.dk/), building an MCP server that integrates Claude with the company's SQL database
