@@ -2,4 +2,4 @@
 
 - 🏫 Software engineering student at Aarhus University.
 - 🐬 Currently volunteering in the Low Voltage department at AU Dolphins, developing their Formula Student car "Winter"
-- 👀 Looking for a student job related to my studies
+- 💼 Working as a student developer at [Millarco](https://www.millarco.dk/), helping set up an MCP server
